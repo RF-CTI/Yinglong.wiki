@@ -1,5 +1,6 @@
 Welcome to the Yinglong wiki!
 
-[API使用方法](https://github.com/RF-CTI/Yinglong/wiki/API%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)
+The Usage of APIs, look at [APIs Usage](https://github.com/RF-CTI/Yinglong/wiki/API-Usage).
 
-[API Usage](https://github.com/RF-CTI/Yinglong/wiki/APIUsage)
+中文版本API使用说明，请查看[API使用方法](https://github.com/RF-CTI/Yinglong/wiki/API%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)。
+
